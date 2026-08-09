@@ -51,7 +51,7 @@ Dashboard Preview
 
 🔗 View Interactive Dashboard
 
-"View my Tableau Public Dashboard" (PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)
+"View my Tableau Public Dashboard" (https://public.tableau.com/app/profile/tamilarasi.v4741/viz/CovidDashboard_17854361466350/Dashboard1)
 
 💡 Key Insights
 
